@@ -392,19 +392,19 @@ em { font-style: italic; }
 /* ================= credentials ================= */
 .cred { background: var(--paper); color: var(--ink); border-bottom: 1px solid var(--line-ink); }
 .cred__inner { display: flex; align-items: center; gap: clamp(20px, 4vw, 56px); padding-top: 28px; padding-bottom: 28px; }
-.cred__logo { flex: none; background: #fff; border-radius: 6px; padding: 12px 18px; box-shadow: 0 1px 0 rgba(12,16,14,.06), 0 10px 30px -18px rgba(12,16,14,.35); }
+.cred__logo { flex: none; display: flex; padding-right: clamp(20px, 4vw, 56px); border-right: 1px solid var(--line-ink); }
 .cred__logo img { width: clamp(170px, 18vw, 230px); height: auto; }
 .cred__text { margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(1.15rem, 2vw, 1.65rem); line-height: 1.25; letter-spacing: -.01em; }
 .cred__text strong { font-weight: 400; }
 .cred__k { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--copper-deep); margin-bottom: 8px; }
 
-.member-badge { display: inline-flex; align-items: center; gap: 14px; margin-top: 32px; padding: 10px 16px 10px 10px; border: 1px solid var(--line); border-radius: 8px; background: rgba(236,230,218,.04); }
-.member-badge__logo { background: #fff; border-radius: 5px; padding: 6px 10px; display: flex; }
-.member-badge__logo img { width: 120px; height: auto; }
+.member-badge { display: inline-flex; align-items: center; gap: 14px; margin-top: 36px; }
+.member-badge__logo { display: flex; padding-right: 14px; border-right: 1px solid var(--line); }
+.member-badge__logo img { width: 130px; height: auto; }
 .member-badge__text { font-size: 13.5px; line-height: 1.4; color: var(--bone-2); max-width: 24ch; }
 
 .footer__member { display: flex; align-items: center; gap: 20px; padding: 24px 0; border-top: 1px solid var(--line); }
-.footer__member img { width: 180px; height: auto; background: #fff; border-radius: 6px; padding: 10px 14px; box-sizing: content-box; }
+.footer__member img { width: 190px; height: auto; }
 .footer__member p { margin: 0; color: var(--bone-2); font-size: 15px; }
 .footer__member strong { color: var(--bone); font-weight: 500; }
 .footer__cols { display: flex; gap: clamp(40px, 6vw, 96px); flex-wrap: wrap; }
@@ -550,3 +550,5 @@ h3.chapter__num { font-weight: 400; }
 .form__done-t { font-family: var(--serif); font-weight: 300; font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.1; letter-spacing: -.02em; color: var(--bone) !important; }
 @keyframes doneIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 @media (max-width: 560px) { .form__row { grid-template-columns: 1fr; } }
+
+@media (max-width: 560px) { .cred__logo { border-right: 0; padding-right: 0; } }
