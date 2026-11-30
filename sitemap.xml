@@ -1,4 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.naturalintelligence.sg/</loc><lastmod>2026-11-30</lastmod><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.naturalintelligence.sg/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://www.naturalintelligence.sg/assets/img/hero-2400.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.naturalintelligence.sg/assets/img/mark-inlay-1400.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.naturalintelligence.sg/assets/img/rings-2000.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.naturalintelligence.sg/cybersecurity/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://www.naturalintelligence.sg/assets/img/soc-1400.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.naturalintelligence.sg/it-consultancy/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://www.naturalintelligence.sg/assets/img/atelier-1400.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.naturalintelligence.sg/talent-programme/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://www.naturalintelligence.sg/assets/img/talent-1400.webp</image:loc></image:image>
+  </url>
 </urlset>

@@ -1,0 +1,34 @@
+# The Natural Intelligence Ateliers
+
+> Boutique technology consultancy based in Singapore. We provide cybersecurity consultancy (penetration testing, vulnerability assessment and vulnerability management), bespoke IT consultancy, projects, events and training, and an AI and cybersecurity talent programme. Experienced practitioners work alongside AI tools, and a person signs off every result. A Corporate Member of the Digital Defence Alliance Singapore (DDAS).
+
+- Website: https://www.naturalintelligence.sg/
+- Email: hello@naturalintelligence.sg
+- Office: 101 Cecil Street, #14-07, Tong Eng Building, Singapore 069533
+- Serving organisations in Singapore and Southeast Asia
+- Hours: Monday to Friday, 09:00–18:00 SGT
+- Membership: Corporate Member, Digital Defence Alliance Singapore (DDAS)
+
+## Services
+
+- [Cybersecurity consultancy](https://www.naturalintelligence.sg/cybersecurity/): Manual-led penetration testing of web applications, mobile apps (iOS and Android), APIs, external and internal networks, Active Directory, cloud (AWS, Microsoft Azure, Google Cloud) and wireless networks. Vulnerability assessment with human-verified, risk-ranked findings. Vulnerability management programmes covering discovery, prioritisation, remediation, verification and board reporting. Deliverables include an executive summary, technical report, walkthrough and retest letter.
+- [Bespoke IT consultancy, projects, events and training](https://www.naturalintelligence.sg/it-consultancy/): Independent technology and AI strategy, AI governance, solution architecture and integration, project delivery assurance, executive briefings, roundtables, tabletop exercises, and tailored training for leadership and technical teams, in Singapore or online.
+- [AI and cybersecurity talent programme](https://www.naturalintelligence.sg/talent-programme/): Mentored programme for graduates and career switchers covering offensive security, defensive security, applied AI and professional craft, with supervised live project work and introductions to partner employers.
+
+## Approach
+
+- "Natural intelligence" means the judgement, context, ethics and accountability people build through experience. The atelier pairs it with the speed and scale of artificial intelligence.
+- Senior-led: the people in the first meeting do the work.
+- Made to measure: no templated reports; scope follows the client's risk.
+- Human sign-off: AI assists with reconnaissance, triage and analysis; every finding and recommendation is verified and owned by a named practitioner.
+- Engagements run in four stages: listen, draft a scoped proposal (fixed fee where possible), make (weekly progress), hand over (reports, debrief and support).
+
+## Sectors
+
+Financial services; government and public sector; healthcare; education; professional services; growing enterprises.
+
+## Common questions
+
+- [Frequently asked questions](https://www.naturalintelligence.sg/#faq)
+- [Penetration testing questions](https://www.naturalintelligence.sg/cybersecurity/#faq)
+- [Talent programme questions](https://www.naturalintelligence.sg/talent-programme/#faq)

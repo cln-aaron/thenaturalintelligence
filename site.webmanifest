@@ -1,0 +1,13 @@
+{
+  "name": "The Natural Intelligence Ateliers",
+  "short_name": "NI Ateliers",
+  "description": "Cybersecurity, IT and AI consultancy in Singapore.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0C100E",
+  "theme_color": "#0C100E",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
