@@ -2,6 +2,9 @@
   'use strict';
   var doc = document.documentElement;
   doc.classList.add('js');
+
+  /* fonts load non-blocking (media=print), then switch on */
+  Array.prototype.forEach.call(document.querySelectorAll('link[data-font]'), function (l) { l.media = 'all'; });
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* nav: solid on scroll, active section */
